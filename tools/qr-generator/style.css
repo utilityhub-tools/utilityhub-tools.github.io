@@ -1,0 +1,31 @@
+/* QR Generator – tool-specific styles */
+
+.tool-desc {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+
+.qr-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+#qr-output {
+  min-height: 120px;
+}
+
+#qr-container {
+  display: inline-block;
+  line-height: 0;
+}
+
+#qr-container canvas {
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+
+#qr-output[hidden] {
+  display: none !important;
+}

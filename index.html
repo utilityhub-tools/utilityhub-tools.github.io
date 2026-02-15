@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Utility Hub – Browser tools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <main class="container" style="padding-top: 2.5rem; padding-bottom: 3rem;">
+    <header class="page-header">
+      <h1>Utility Hub</h1>
+      <p>Small browser-based tools: QR codes, converters, text helpers, and more.</p>
+    </header>
+
+    <div class="tools-grid" id="tools-grid">
+      <!-- Cards are injected by js/main.js from js/tools-data.js -->
+      <noscript>
+        <a href="tools/qr-generator/" class="tool-card">
+          <span class="tool-card__icon">▣</span>
+          <span class="tool-card__title">QR Code Generator</span>
+          <span class="tool-card__desc">Create QR codes from text or URLs. Download as PNG.</span>
+        </a>
+      </noscript>
+    </div>
+  </main>
+
+  <script src="js/tools-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

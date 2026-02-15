@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator – Utility Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/layout.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container tool-page" style="padding-top: 2rem; padding-bottom: 3rem;">
+    <div class="content">
+      <a href="../../index.html" class="back-link">← Back to Utility Hub</a>
+
+      <h1>QR Code Generator</h1>
+      <p class="tool-desc">Enter text or a URL to generate a QR code. Download it as a PNG image.</p>
+
+      <div class="input-group">
+        <label for="qr-input">Content (text or URL)</label>
+        <textarea id="qr-input" placeholder="https://example.com or any text..." rows="3">https://example.com</textarea>
+      </div>
+
+      <div class="qr-actions">
+        <button type="button" class="btn btn--primary" id="qr-generate">Generate QR code</button>
+        <button type="button" class="btn btn--secondary" id="qr-download" disabled>Download PNG</button>
+      </div>
+
+      <div class="output-box" id="qr-output" hidden>
+        <div id="qr-container"></div>
+        <p id="qr-message">Your QR code appears above.</p>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
